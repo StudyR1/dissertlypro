@@ -8,6 +8,16 @@
   RewriteEngine On
   RewriteBase /
   DirectorySlash Off
+
+  # Return a real 410 for known injected query and file-path spam before redirects or SPA fallback.
+  RewriteCond %{REQUEST_URI} \.(?:shtml|sthml)$ [NC,OR]
+  RewriteCond %{QUERY_STRING} (^|&)items(?:/|%2f|$) [NC]
+  RewriteRule ^ - [G,L]
+
+  # This phantom variant was observed on the Australian landing page in Search Console.
+  RewriteCond %{REQUEST_URI} ^/au/?$ [NC]
+  RewriteCond %{QUERY_STRING} ^NA(?:=.*)?$ [NC]
+  RewriteRule ^ - [G,L]
   
   # Force HTTPS (uncomment when SSL is configured)
   RewriteCond %{HTTPS} off

@@ -1,6 +1,8 @@
 export interface BlogPost {
   slug: string;
   title: string;
+  seoTitle?: string;
+  quickAnswer?: string;
   excerpt: string;
   metaDescription: string;
   content: string[];
@@ -550,6 +552,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "systematic-literature-review-methodology-prisma",
     title: "Systematic Literature Review: Methodology & PRISMA Guide",
+    quickAnswer: "A systematic review uses a focused question and a documented, repeatable search and screening process. PRISMA is a reporting guideline—not a review method—used to transparently describe how studies were found, assessed, and selected.",
     excerpt: "A comprehensive guide to conducting systematic literature reviews for your dissertation, including PRISMA methodology, database searching, and quality assessment.",
     metaDescription: "Learn how to conduct a systematic literature review using PRISMA methodology. Step-by-step guide covering search strategy, screening, and synthesis for dissertations.",
     category: "Literature Review",
@@ -560,7 +563,7 @@ export const blogPosts: BlogPost[] = [
     readTime: "19 min read",
     keywords: ["systematic literature review", "PRISMA", "systematic review methodology", "meta-analysis", "evidence synthesis"],
     content: [
-      "A systematic literature review is a rigorous, replicable method for identifying, evaluating, and synthesizing all relevant research on a specific question. Unlike narrative reviews, systematic reviews follow explicit methodology to minimize bias and maximize transparency. This guide walks you through the process step by step.",
+      "A systematic literature review is a rigorous, replicable process for identifying, evaluating, and synthesizing research on a focused question. PRISMA 2020 is a reporting guideline, not the review method itself. Use the [free PRISMA flow diagram tool](/tools/prisma-flow) to document your screening counts.",
       
       "## What Is a Systematic Review?",
       "A systematic review differs from a traditional narrative literature review in several key ways: **Explicit methodology**: Every step is documented and replicable. **Comprehensive search**: Aims to identify all relevant studies, not just convenient ones. **Quality assessment**: Critically evaluates study quality using standardized tools. **Transparent reporting**: Uses frameworks like PRISMA for clear documentation. **Synthesis**: May include meta-analysis (statistical combination of results).",
@@ -2241,6 +2244,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "academic-networking-phd-students",
     title: "Academic Networking for PhD Students: Building Your Scholarly Network",
+    seoTitle: "PhD Networking: Build Your Academic Network",
     excerpt: "Learn how to build meaningful professional relationships in academia. From conferences to social media, discover networking strategies that advance your career.",
     metaDescription: "Complete guide to academic networking for PhD students. Learn conference strategies, social media tips, and relationship-building techniques for your academic career.",
     featured: false,
@@ -2347,6 +2351,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "failed-dissertation-case-study-scope-creep",
     title: "Failed Dissertation Case Study: When Scope Creep Destroyed 3 Years of Work",
+    seoTitle: "Dissertation Failure: Scope Creep Case Study",
     excerpt: "An anonymized analysis of how an ambitious PhD candidate's dissertation collapsed under the weight of an ever-expanding research scope. Learn the warning signs and prevention strategies.",
     metaDescription: "Learn from a real failed dissertation case study where scope creep led to project failure. Understand warning signs, prevention strategies, and how to protect your PhD research.",
     category: "Case Studies",
@@ -2392,6 +2397,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "failed-dissertation-case-study-supervisor-breakdown",
     title: "Failed Dissertation Case Study: A Supervisor Relationship That Destroyed a PhD",
+    seoTitle: "Supervisor Conflict: PhD Failure Case Study",
     excerpt: "How miscommunication, conflicting expectations, and unwillingness to seek help led to one doctoral candidate's devastating academic failure.",
     metaDescription: "Case study analyzing how a toxic supervisor relationship led to dissertation failure. Learn warning signs and communication strategies.",
     category: "Case Studies",
@@ -2438,6 +2444,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "failed-dissertation-case-study-methodology-mismatch",
     title: "Failed Dissertation Case Study: Wrong Methodology, Wrong Conclusions",
+    seoTitle: "Dissertation Failure: Methodology Mismatch",
     excerpt: "How choosing the wrong research methodology undermined an otherwise excellent dissertation, leading to examination failure.",
     metaDescription: "Case study of dissertation failure due to methodology mismatch. Learn how choosing wrong methods can invalidate findings.",
     category: "Case Studies",
@@ -2486,6 +2493,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "failed-dissertation-case-study-ethics-catastrophe",
     title: "Failed Dissertation Case Study: The Ethics Approval Disaster That Ended a Career",
+    seoTitle: "Ethics Approval Failure: PhD Case Study",
     excerpt: "How shortcuts through ethics approval led to data invalidation, investigation, and complete academic failure. A stark warning about research integrity.",
     metaDescription: "Case study of dissertation failure due to ethics violations. Learn how cutting corners can destroy your PhD permanently.",
     category: "Case Studies",
@@ -2835,6 +2843,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "oxford-dphil-timeline-complete-guide",
     title: "Oxford DPhil Timeline: Complete Guide to Doctoral Success (2025)",
+    seoTitle: "Oxford DPhil Timeline & Milestones",
     excerpt: "Navigate Oxford's unique DPhil journey from admission to viva. Understand confirmation of status, the tutorial system, and key milestones for doctoral success at the world's oldest English-speaking university.",
     metaDescription: "Complete guide to the Oxford DPhil timeline. Learn about confirmation of status, transfer of status, viva preparation, and navigating Oxford's collegiate system for doctoral success.",
     featured: false,
@@ -2949,6 +2958,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "harvard-dissertation-requirements-complete-guide",
     title: "Harvard Dissertation Requirements: Complete Guide for Doctoral Students (2025)",
+    seoTitle: "Harvard Dissertation Requirements",
     excerpt: "Everything you need to know about Harvard's doctoral dissertation requirements, from prospectus to defense. Navigate GSAS, professional schools, and the path to becoming a Harvard PhD.",
     metaDescription: "Complete guide to Harvard dissertation requirements. Learn about prospectus development, qualifying exams, dissertation committees, and defense preparation for Harvard PhD students.",
     featured: false,
@@ -3080,6 +3090,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "cambridge-phd-guide-milestones-requirements",
     title: "Cambridge PhD Guide: Milestones, Requirements & Tips for Success (2025)",
+    seoTitle: "Cambridge PhD Milestones & Requirements",
     excerpt: "Navigate the Cambridge PhD from admission to viva. Understand first-year registration, the PhD upgrade process, and what makes doctoral study at Cambridge unique.",
     metaDescription: "Complete guide to Cambridge PhD requirements and milestones. Learn about first-year registration, PhD upgrade, thesis submission, and viva preparation at Cambridge University.",
     featured: false,
@@ -3181,6 +3192,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "mit-thesis-requirements-complete-guide",
     title: "MIT Thesis Requirements: Complete Guide for Graduate Students (2025)",
+    seoTitle: "MIT Thesis Requirements & Length Guide",
+    quickAnswer: "MIT does not publish one universal thesis word count for every graduate program. MIT Libraries says departments may set stricter requirements, so use your program and advisor’s guidance. If you mean time to degree, MIT Biology reports an average of 5½–6 years; that is program duration, not thesis length.",
     excerpt: "Navigate MIT's rigorous thesis requirements for SM and PhD students. Learn about qualifying exams, thesis committee formation, and the unique expectations of MIT graduate programmes.",
     metaDescription: "Complete guide to MIT thesis requirements. Learn about SM thesis expectations, PhD qualifying exams, thesis committee formation, and defense preparation for MIT graduate students.",
     featured: false,
@@ -3200,7 +3213,7 @@ export const blogPosts: BlogPost[] = [
       { id: "defense", title: "The Thesis Defense" },
     ],
     content: [
-      "MIT's graduate programmes are renowned for technical excellence and rigorous standards. Whether you're pursuing an SM (Master of Science) or PhD, your thesis must meet MIT's exacting expectations. This guide covers requirements across departments, with emphasis on what makes MIT unique.",
+      "MIT's thesis preparation specifications cover institute-wide formatting and submission; individual departments may set stricter requirements. For an MIT Biology PhD, the department reports an average 5½–6 years to degree — a program timeline, not a required thesis word count. See the [MIT Libraries thesis specifications](https://libraries.mit.edu/distinctive-collections/thesis-specs/) and [MIT Biology graduate program](https://biology.mit.edu/graduate/prospective-students/application-process/) for current requirements.",
 
       "## MIT Graduate Programmes",
       "MIT offers two primary graduate paths:",
@@ -3209,7 +3222,7 @@ export const blogPosts: BlogPost[] = [
       "Some programmes offer an **MEng** (Master of Engineering) with project rather than thesis, and the **SM without thesis** option exists in select departments. Check your specific programme requirements.",
 
       "## SM Thesis Requirements",
-      "MIT SM theses typically run 50-100 pages and demonstrate ability to:",
+      "MIT does not specify one page count for every SM thesis. Confirm the expected scope with your department and advisor; the institute-wide specifications focus on formatting and submission.",
       "- Conduct independent research",
       "- Apply advanced technical knowledge",
       "- Communicate complex ideas clearly",
@@ -3285,6 +3298,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "stanford-dissertation-guide-requirements-process",
     title: "Stanford Dissertation Guide: Requirements & Process for PhD Students (2025)",
+    seoTitle: "Stanford PhD Dissertation Guide",
     excerpt: "Navigate Stanford's doctoral requirements from coursework to dissertation defense. Understand quarter system timing, committee formation, and what makes Stanford PhDs distinctive.",
     metaDescription: "Complete guide to Stanford dissertation requirements. Learn about PhD milestones, qualifying exams, dissertation reading committee, and oral examination for Stanford doctoral students.",
     featured: false,
@@ -3394,6 +3408,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "melbourne-phd-candidature-confirmation-guide",
     title: "Melbourne PhD Guide: Candidature Confirmation & Key Milestones (2025)",
+    seoTitle: "Melbourne PhD Candidature Guide",
     excerpt: "Navigate the University of Melbourne's doctoral requirements including candidature confirmation, annual progress reviews, and thesis examination. Essential guide for Melbourne HDR students.",
     metaDescription: "Complete guide to University of Melbourne PhD requirements. Learn about candidature confirmation, annual progress review, thesis submission, and oral examination for Melbourne doctoral students.",
     featured: false,
@@ -3495,6 +3510,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "imperial-college-phd-research-guide",
     title: "Imperial College PhD Research Guide: Excellence in STEM Doctoral Studies",
+    seoTitle: "Imperial College PhD Research Guide",
     excerpt: "Master Imperial College London's rigorous STEM-focused PhD programme with our comprehensive guide covering early stage assessment, late stage review, and thesis requirements.",
     metaDescription: "Complete guide to Imperial College London PhD requirements. Navigate early stage assessment, late stage review, and thesis submission for successful doctoral completion.",
     featured: false,
@@ -3592,6 +3608,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ucl-phd-doctoral-guide",
     title: "UCL PhD Guide: Navigating Doctoral Research at University College London",
+    seoTitle: "UCL PhD Guide: Doctoral Research",
     excerpt: "Complete guide to UCL's doctoral programme covering upgrade from MPhil to PhD, thesis requirements, and the viva examination process for successful completion.",
     metaDescription: "Comprehensive UCL PhD guide covering upgrade requirements, thesis submission, and viva preparation. Essential reading for University College London doctoral candidates.",
     featured: false,
@@ -3886,6 +3903,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "anu-phd-thesis-guide",
     title: "ANU PhD Guide: Doctoral Excellence at Australian National University",
+    seoTitle: "ANU PhD Thesis & Doctoral Guide",
     excerpt: "Navigate ANU's doctoral programme with our comprehensive guide to annual milestones, thesis requirements, and the examination process for PhD candidates.",
     metaDescription: "Complete ANU PhD guide covering annual progress reviews, thesis submission, and examination. Essential for Australian National University doctoral candidates.",
     featured: false,
@@ -3988,6 +4006,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "monash-phd-candidature-guide",
     title: "Monash PhD Guide: Navigating Doctoral Candidature Successfully",
+    seoTitle: "Monash PhD Candidature Guide",
     excerpt: "Master Monash University's doctoral programme with our comprehensive guide to confirmation, progress reviews, and thesis examination requirements.",
     metaDescription: "Complete Monash PhD guide covering confirmation of candidature, milestones, and examination. Essential for Monash University doctoral candidates.",
     featured: false,
@@ -4090,6 +4109,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "waterloo-phd-thesis-guide",
     title: "Waterloo PhD Guide: Engineering Doctoral Excellence at University of Waterloo",
+    seoTitle: "Waterloo PhD Thesis Guide",
     excerpt: "Navigate University of Waterloo's renowned doctoral programme with our guide to comprehensive exams, thesis requirements, and defense procedures.",
     metaDescription: "Complete University of Waterloo PhD guide covering comprehensive exams, thesis writing, and defense. Essential for Waterloo doctoral candidates in engineering and sciences.",
     featured: false,
@@ -4196,6 +4216,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "lse-phd-dissertation-guide",
     title: "LSE PhD Guide: Excellence in Social Science Doctoral Research",
+    seoTitle: "LSE PhD Research & Dissertation Guide",
     excerpt: "Navigate London School of Economics' rigorous doctoral programme with our guide to upgrade, thesis requirements, and viva examination for social science PhDs.",
     metaDescription: "Complete LSE PhD guide covering upgrade from MPhil, thesis writing, and viva preparation. Essential for London School of Economics doctoral candidates.",
     featured: false,
@@ -4293,6 +4314,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "sydney-phd-thesis-guide",
     title: "Sydney PhD Guide: Doctoral Excellence at University of Sydney",
+    seoTitle: "University of Sydney PhD Guide",
     excerpt: "Navigate University of Sydney's HDR programme with our comprehensive guide to annual progress reviews, thesis requirements, and external examination.",
     metaDescription: "Complete University of Sydney PhD guide covering progress milestones, thesis submission, and examination. Essential for Sydney doctoral candidates.",
     featured: false,
@@ -4394,6 +4416,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "toronto-phd-dissertation-guide",
     title: "University of Toronto PhD Guide: Doctoral Excellence in Canada",
+    seoTitle: "University of Toronto PhD Guide",
     excerpt: "Navigate U of T's comprehensive doctoral programme with our guide to qualifying exams, thesis requirements, and defense procedures for Canada's top research university.",
     metaDescription: "Complete University of Toronto PhD guide covering comprehensive exams, thesis writing, and defense. Essential for U of T doctoral candidates.",
     featured: false,
@@ -4494,6 +4517,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "ubc-phd-thesis-guide",
     title: "UBC PhD Guide: Doctoral Success at University of British Columbia",
+    seoTitle: "UBC PhD Thesis Guide",
     excerpt: "Navigate UBC's doctoral programme with our comprehensive guide to comprehensive exams, thesis requirements, and final examination for BC's leading research university.",
     metaDescription: "Complete UBC PhD guide covering comprehensive examination, thesis writing, and defense. Essential for University of British Columbia doctoral candidates.",
     featured: false,
@@ -4900,6 +4924,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-cite-chatgpt-apa-mla-chicago-harvard",
     title: "How to Cite ChatGPT in APA, MLA, Chicago, and Harvard Formats",
+    seoTitle: "Cite ChatGPT in APA, MLA, Chicago & Harvard",
     excerpt: "Complete guide to citing AI tools in your dissertation. Learn the correct citation formats for ChatGPT, Claude, and other AI assistants across all major academic styles.",
     metaDescription: "Learn how to cite ChatGPT and AI tools correctly in APA 7th edition, MLA 9th edition, Chicago, and Harvard referencing styles. Includes examples and templates.",
     featured: false,
@@ -5032,6 +5057,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-write-a-literature-review",
     title: "How to Write a Literature Review: The Complete 2026 Guide (with Examples)",
+    seoTitle: "How to Write a Literature Review: 2026",
     excerpt: "Step-by-step guide to writing a literature review for a Master's or PhD dissertation — search strategy, synthesis frameworks, common mistakes, and a downloadable APA template.",
     metaDescription: "How to write a literature review for your dissertation: search strategy, synthesis, theoretical framework, common mistakes, and downloadable APA template. 2026 guide.",
     featured: true,
@@ -5168,6 +5194,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "apa-literature-review-example",
     title: "APA Literature Review Example: Annotated Sample with Structure & Citations",
+    seoTitle: "APA Literature Review Example & Analysis",
     excerpt: "A complete annotated APA-format literature review example — showing structure, in-text citation, synthesis, and reference list formatting for Master's and PhD students.",
     metaDescription: "APA literature review example with annotated structure, in-text citations, thematic synthesis, and reference list. Free downloadable APA 7th edition template.",
     image: "/images/blog/foundation-literature-review.jpg",
@@ -5237,6 +5264,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "how-to-write-a-dissertation-proposal-step-by-step",
     title: "How to Write a Dissertation Proposal: Step-by-Step Guide for Master's and PhD Students",
+    seoTitle: "Dissertation Proposal: Step-by-Step Guide",
     excerpt: "A clear step-by-step guide to writing a dissertation proposal — research question, literature gap, methodology, ethics, timeline, and committee defence.",
     metaDescription: "How to write a dissertation proposal step by step: research question, gap, methodology, ethics, timeline, and committee defence. Master's & PhD guide.",
     image: "/images/blog/foundation-dissertation-writing.jpg",
@@ -5316,9 +5344,11 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: "best-dissertation-writing-services-comparison",
-    title: "Best Dissertation Writing Services 2026: Honest Review & Comparison (DissertlyPro, PhDify, EduBirdie, PapersOwl)",
-    excerpt: "An honest comparison of the four most popular dissertation writing services in 2026 — pricing, expert quality, turnaround, refund policy, and which one fits which use case.",
-    metaDescription: "Best dissertation writing services 2026 compared: DissertlyPro (from $15/page), PhDify, EduBirdie, PapersOwl, Academized. Pricing, Turnitin safety, revisions and refunds.",
+    title: "Best Dissertation Writing Services: 2026 Comparison",
+    seoTitle: "Best Dissertation Services Compared (2026)",
+    quickAnswer: "Choose support based on your project and your university’s rules. Compare expert qualifications, written scope, current pricing, revisions, privacy, and refund terms. DissertlyPro is included here, so this is a disclosed brand comparison rather than an independent ranking.",
+    excerpt: "A disclosed comparison of dissertation support services, covering pricing, expert qualifications, revisions, privacy, and what to verify before choosing a provider.",
+    metaDescription: "Compare dissertation services by price, qualifications, revisions, privacy, and payments. DissertlyPro is included; see limitations and a buyer’s checklist.",
     image: "/images/blog/foundation-dissertation-writing.jpg",
     category: "Dissertation Writing",
     author: "Dr. Marcus Allen",
@@ -5339,11 +5369,9 @@ export const blogPosts: BlogPost[] = [
       { id: "which-one", title: "Which One Should You Pick?" },
     ],
     content: [
-      "## Quick Answer",
-      "**The best dissertation writing service for Master's and PhD students in 2026 is one that assigns a subject-matched PhD expert, shows its price before you pay, splits payment into milestones, includes a Turnitin and AI report, and never stores your work in public databases.** DissertlyPro starts at $15 per page with no consultation or order-form fee and free revisions; bidding platforms like EduBirdie and PapersOwl can be cheaper for short papers but vary more in quality.",
-      "We acknowledge the obvious conflict in writing this comparison — DissertlyPro is one of the services being reviewed. We have tried to compensate for that with honesty: where competitors win on a dimension, we say so. Use this as one input, not the final word.",
+      "Disclosure: This page is published by DissertlyPro, which is one of the services included. Competitor pricing, features, and policies can change; confirm current terms directly with each provider before purchasing. This is a disclosed brand comparison, not an independent ranking.",
       "## How We Compared",
-      "Four dimensions: (1) **expert quality** — are writers actually PhD-qualified in the subject area, (2) **pricing transparency** — fixed prices vs surprise upcharges, (3) **turnaround and revision process** — milestone control vs all-or-nothing delivery, (4) **refund and dispute policy** — what actually happens if you reject a draft.",
+      "We organize the comparison around four decision points: (1) **expert qualifications** — who will support the project and in what field, (2) **pricing transparency** — whether a written quote explains the full cost, (3) **revisions and delivery** — what the written scope and timeline include, and (4) **privacy and refunds** — how your files are handled and what happens if plans change. Competitor entries are not independently tested; verify each provider’s current terms.",
       "## Side-by-Side Comparison",
       "| Dimension | DissertlyPro | EduBirdie | PapersOwl | Academized |",
       "|---|---|---|---|---|",
@@ -5391,7 +5419,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       { question: "Is PhDify legit?", answer: "We have not independently tested PhDify. Check any service — including ours — for a named PhD expert, price before payment, milestone payments, an included Turnitin/AI report and a written refund policy." },
       { question: "What is the most affordable dissertation writing service?", answer: "DissertlyPro starts at $15 per page with no consultation or order-form fee and free revisions. Bidding sites can be cheaper for short papers but quality varies between writers." },
-      { question: "Are dissertation writing services legal?", answer: "Yes — academic support services are legal in most countries. Universities permit them as research support and editing, provided you do not pass off work as solely your own when collaboration occurred. Disclosure in acknowledgements is good practice." },
+      { question: "Are dissertation writing services legal?", answer: "The legal position depends on jurisdiction, and university rules differ. Use only support your institution permits, retain responsibility for your own work, and disclose assistance when required. Check the provider’s academic-integrity policy before ordering." },
       { question: "Can a service really write a PhD dissertation?", answer: "Reputable services do not sell pre-written dissertations. They provide model chapters, methodology design, analysis, and editing — with you as the principal researcher who learns, defends, and submits the work. We do not sell finished dissertations and warn against any service that claims to." },
       { question: "How do I avoid scam services?", answer: "Red flags: hidden pricing, full payment upfront with no milestone option, no named expert assigned, no plagiarism/AI report included, no refund policy. Green flags: GDPR/NDA infrastructure, milestone payments, subfield-matched experts, transparent pricing." },
       { question: "Will my university detect that I used a service?", answer: "Only if the work is detectably non-original (plagiarised or AI-generated). Human-written original work with no public footprint does not appear in detection databases. All reputable services scan with Turnitin and AI detectors before delivery." },
@@ -5401,6 +5429,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "dissertation-adhd-guide",
     title: "Navigating Your Dissertation with ADHD: Strategies for Focus and Success",
+    seoTitle: "Dissertation with ADHD: Focus & Finish",
     excerpt: "An evidence-informed guide to finishing a dissertation with ADHD: executive-function scaffolds, focus systems, writing rituals, and support structures that work for long-horizon research.",
     metaDescription: "ADHD dissertation guide: proven strategies for focus, executive function, writing routines, and finishing your PhD or Master's thesis with ADHD.",
     category: "Work-Life Balance",

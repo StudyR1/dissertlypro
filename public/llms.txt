@@ -15,7 +15,7 @@ DissertlyPro is a premium academic support service founded to help postgraduate 
 ## Pages
 
 - [Home](/): Premium dissertation and thesis support for Master's and PhD students.
-- [Dissertation Writing Services](/dissertation-writing-services): End-to-end dissertation writing — proposal through viva prep.
+- [Dissertation Writing Services](/dissertation-writing-services): Research guidance, editing, methodology, data-analysis, and chapter support from proposal through viva prep, within academic-integrity boundaries.
 - [All Services](/services): Full catalogue of academic support services.
 - [Pricing](/pricing): Transparent pricing for chapters, full dissertations, and monthly plans.
 - [How It Works](/consultation): Free information on how ordering works — no consultation fee.
@@ -40,6 +40,13 @@ DissertlyPro is a premium academic support service founded to help postgraduate 
 - [Australia Dissertation Help](/au): Support for Australian postgraduates.
 - [Canada Dissertation Help](/ca): Support for Canadian postgraduates.
 - [Glossary](/glossary): Academic and research terminology glossary.
+
+## Academic Integrity and Current Pricing
+
+- DissertlyPro provides guidance, mentoring, editing, research-methodology, and data-analysis support; it does not complete assignments for submission or guarantee grades.
+- Students remain responsible for their work and must follow their institution's rules and disclosure requirements. Read the [Academic Integrity Policy](/ethics).
+- Project scope and pricing vary. Check [current pricing](/pricing) or use the [quote calculator](/tools/quote-calculator) before deciding.
+- Before ordering any academic support, confirm the written scope, expert qualifications, revision terms, privacy protections, and refund policy.
 
 ## Our Services
 

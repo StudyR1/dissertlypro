@@ -1,0 +1,6 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  DirectorySlash Off
+  RewriteRule ^$ https://dissertlypro.com/au [R=301,L]
+  RewriteRule ^(.*)$ https://dissertlypro.com/$1 [R=301,L,NE]
+</IfModule>

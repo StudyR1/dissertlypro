@@ -1,0 +1,7 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  DirectorySlash Off
+  RewriteRule ^$ https://dissertlypro.com/uk [R=301,L]
+  RewriteRule ^dissertation-services-uk/?$ https://dissertlypro.com/uk [R=301,L,QSD]
+  RewriteRule ^(.*)$ https://dissertlypro.com/$1 [R=301,L,NE]
+</IfModule>

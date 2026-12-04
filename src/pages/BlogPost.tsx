@@ -38,6 +38,22 @@ const regionNames: Record<string, string> = {
   ca: "Canada",
 };
 
+const formatBlogContent = (content: string) => {
+  const escapedContent = content
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/\"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+
+  return escapedContent
+    .replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+|\/(?!\/)[^)]*)\)/g, (_match, label: string, href: string) => {
+      const externalAttributes = href.startsWith("https://") ? ' target="_blank" rel="noopener noreferrer"' : "";
+      return `<a href="${href}"${externalAttributes}>${label}</a>`;
+    })
+    .replace(/\*\*(.*?)\*\*/g, '<strong class="text-foreground">$1</strong>');
+};
+
 const BlogPost = () => {
   const { slug } = useParams();
   const post = blogPosts.find(p => p.slug === slug);
@@ -66,7 +82,7 @@ const BlogPost = () => {
   return (
     <Layout>
       <SEO 
-        title={post.title}
+        title={post.seoTitle ?? post.title}
         description={post.metaDescription}
         canonical={`/blog/${slug}`}
         type="article"
@@ -157,6 +173,30 @@ const BlogPost = () => {
       <section className="py-12 lg:py-20 bg-background">
         <div className="container px-4 sm:px-6">
           <div className="max-w-3xl mx-auto">
+            {post.quickAnswer && (
+              <aside className="mb-8 border-l-4 border-accent bg-secondary/40 px-5 py-5 sm:px-6" aria-label="Quick answer">
+                <h2
+                  id={post.slug === "best-dissertation-writing-services-comparison" ? "quick-answer" : undefined}
+                  className="font-serif text-xl font-semibold text-foreground mb-2"
+                >
+                  Quick answer
+                </h2>
+                <p className="text-muted-foreground leading-relaxed m-0">{post.quickAnswer}</p>
+                {post.slug === "best-dissertation-writing-services-comparison" && (
+                  <div className="mt-4 flex flex-wrap items-center gap-3">
+                    <Button asChild size="sm">
+                      <Link to="/tools/quote-calculator">
+                        Check your current estimate <ArrowRight className="ml-2 h-4 w-4" />
+                      </Link>
+                    </Button>
+                    <Link to="/ethics" className="text-primary underline underline-offset-4 font-medium">
+                      Review our academic-integrity policy
+                    </Link>
+                  </div>
+                )}
+              </aside>
+            )}
+
             {/* Table of Contents */}
             {post.tableOfContents && post.tableOfContents.length > 0 && (
               <div className="bg-cream-warm rounded-xl p-6 mb-10 border border-border">
@@ -202,7 +242,7 @@ const BlogPost = () => {
                 }
                 return (
                   <p key={index} className="text-muted-foreground font-sans leading-relaxed mb-4" 
-                     dangerouslySetInnerHTML={{ __html: paragraph.replace(/\*\*(.*?)\*\*/g, '<strong class="text-foreground">$1</strong>') }} 
+                     dangerouslySetInnerHTML={{ __html: formatBlogContent(paragraph) }}
                   />
                 );
               })}

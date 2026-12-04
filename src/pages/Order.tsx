@@ -574,7 +574,7 @@ const Order = () => {
                             <Checkbox checked={f.agreed} onCheckedChange={(v) => update("agreed", Boolean(v))} />
                             <span>
                               I agree to the <a href="/terms-and-conditions" className="underline text-copper">terms</a> and
-                              &nbsp;<a href="/privacy-policy" className="underline text-copper">privacy policy</a>, including confidentiality of my order and files.
+                            &nbsp;<a href="/privacy" className="underline text-copper">privacy policy</a>, including confidentiality of my order and files.
                             </span>
                           </label>
 
