@@ -1,8 +1,8 @@
 # SEO optimization roadmap
 
-- [ ] Persist the verified spam-pattern HTTP 410 rules in the cPanel source and stage separate subdomain redirect templates.
-- [ ] Remove duplicate descriptions and shorten search-result titles without changing article headings.
-- [ ] Improve the comparison article's snippet, transparency, and quote-path; add concise direct answers to priority guides.
-- [ ] Refresh factual AI-discovery guidance and normalize the confirmed internal privacy-policy link.
-- [ ] Validate changed page metadata and routing, review build diagnostics, then commit the completed code changes.
-- [ ] Hold backlink disavow until a complete, verified referring-domain export and GSC review are available.
+- [x] Spam 410 rules in public/.htaccess; subdomain redirect templates in deployment/cpanel.
+- [x] Duplicate descriptions removed; short search titles for 26 articles.
+- [x] Comparison article disclosure, snippet, quick answer; MIT & PRISMA quick answers.
+- [x] AI-discovery files and privacy link updated.
+- [ ] Upload subdomain redirect files in cPanel (needs owner access).
+- [ ] Disavow: waits on a full verified backlink export reviewed in Search Console.
